@@ -1,6 +1,6 @@
 package model;
 
-public abstract class Food {
+public abstract class Food { //абстрактный класс
     protected int amount; // количество продукта в кг
     protected double price; // цена за единицу
     protected boolean isVegetarian; // вегетарианский ли продукт
