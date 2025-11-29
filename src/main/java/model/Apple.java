@@ -8,7 +8,9 @@ public class Apple extends Food implements Discountable {
         this.colour = colour;
     }
 
-    public String getColour() { return colour; }
+    public String getColour() {
+        return colour;
+    }
 
     @Override
     public double getDiscount() {
